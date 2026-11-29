@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202611292203)</title>
+      <pubDate>Sun, 29 Nov 2026 22:05:58 +0000</pubDate>
+      <sparkle:version>202611292203</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Accounts by hand:** add a card, loan or bank account no bank shares (Apple Card, a closed card that still has a balance). It shows on Today under «By hand» with what is owed and the date.
+- **Statements:** upload an Apple Card or Amex CSV or OFX and see what changes before you save it. A PDF goes to your finance agent to read.
+- A statement's minimum payment and due date now show in Cards due.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="0szltSEHE7Cbw8o08OGbqsmVaubh9AhH9CvgKysN/j3qv3s+Q65B6IwoF7fHHJA1xqMW3oXDUtLzgM689R90Ag==" length="14098840" />
+    </item>
+    <item>
       <title>0.1.0 (202611241756)</title>
       <pubDate>Tue, 24 Nov 2026 17:59:55 +0000</pubDate>
       <sparkle:version>202611241756</sparkle:version>
