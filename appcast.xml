@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202611300705)</title>
+      <pubDate>Mon, 30 Nov 2026 07:08:40 +0000</pubDate>
+      <sparkle:version>202611300705</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- **Statements for every account:** each account now keeps its monthly statements, by month. Drop in a PDF, CSV or OFX.
+- **Checked against your bank:** for a connected bank, a statement is checked against the bank feed: the balance, and every line found or missing. A difference goes to Review with one tap.
+- **Books › Statements:** every account by month at a glance, and what is still missing. Reconcile can start from the month's statement.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="Hd5uPAQIbF/PeDqJZ8J/F+RXN6PeuS8MlbNQNG702ESTtoAoDBSRULsAee+HqrDIBsaG4cmV/eRZOoIGNTrQCQ==" length="15116796" />
+    </item>
+    <item>
       <title>0.1.0 (202611292203)</title>
       <pubDate>Sun, 29 Nov 2026 22:05:58 +0000</pubDate>
       <sparkle:version>202611292203</sparkle:version>
