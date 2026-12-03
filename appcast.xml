@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612030543)</title>
+      <pubDate>Thu, 03 Dec 2026 05:47:52 +0000</pubDate>
+      <sparkle:version>202612030543</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One SRG+ sign-in: if another SRG+ app on this Mac is already signed in, the sign-in screen offers "Continue as ..." with Touch ID.
+- The email or phone field and its button stay in view on every window size.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="WLQW4ArVcPDmbWg1+NEcSL0CZTYRjxWhAuRm8zWINJGF2LyNpbSExHDxmzwCgIAIZ4QM4iiCouNzO2xW9EHnAA==" length="15306402" />
+    </item>
+    <item>
       <title>0.1.0 (202612010658)</title>
       <pubDate>Tue, 01 Dec 2026 07:01:28 +0000</pubDate>
       <sparkle:version>202612010658</sparkle:version>
