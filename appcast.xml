@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612050757)</title>
+      <pubDate>Sat, 05 Dec 2026 08:00:58 +0000</pubDate>
+      <sparkle:version>202612050757</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Review opens with its lines at once: no more long grey rows when you come from Books or Rules.
+- Review now reaches every line of the year, not only the newest 1,000. Older pages load in the background, and the count at the bottom shows the whole list.
+- Search in Review finds any line, even one the list hasn't loaded yet.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="1Dsw25XfutgZkfKDMwLCGsI5s2yzZNb+ptGKnQR1Wk4otnaARCAJ27ifRM4VjqSrVUi5T3rZzsyrLrgs6bu3BA==" length="15535967" />
+    </item>
+    <item>
       <title>0.1.0 (202612050745)</title>
       <pubDate>Sat, 05 Dec 2026 07:49:32 +0000</pubDate>
       <sparkle:version>202612050745</sparkle:version>
