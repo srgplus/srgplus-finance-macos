@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612050818)</title>
+      <pubDate>Sat, 05 Dec 2026 08:22:36 +0000</pubDate>
+      <sparkle:version>202612050818</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Approvals is a table now: vendor with its logo, what for, when due, from which account and how much, with Deny and Approve on each row. Switch to cards in the toolbar.
+- Vendor logos in Approvals, Bills and on each bill.
+- iPhone: Approvals is a simple list. Swipe a bill to approve or deny it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="BRIFtJ0HsGBIX1pX9exYNJdHRezdi7SFJsv/B2AXFo5PItjo18WNo/PwJqIw3xyJ2V6p8KSNJvkGRnnzVOhtCg==" length="15716450" />
+    </item>
+    <item>
       <title>0.1.0 (202612050757)</title>
       <pubDate>Sat, 05 Dec 2026 08:00:58 +0000</pubDate>
       <sparkle:version>202612050757</sparkle:version>
