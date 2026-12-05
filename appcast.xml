@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612050745)</title>
+      <pubDate>Sat, 05 Dec 2026 07:49:32 +0000</pubDate>
+      <sparkle:version>202612050745</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Payments shows who each payment went to (or came from) with their logo, and its category in the books. Pick or change the vendor from the payment.
+- The «Books» column is now «Bill / invoice».
+- Finding a category is quicker: the category picker has a search field. Type a few letters and press Return. Works in Review, Split, Rules and journal entries.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="0Ki8mST/jcyClH6BMAT7BBmKaB/zGaf5afAg57mbAmq+7cnbkLpkoGexXtDoi9KSolHC/rUf320WwjH3yMwLBQ==" length="15500211" />
+    </item>
+    <item>
       <title>0.1.0 (202612030543)</title>
       <pubDate>Thu, 03 Dec 2026 05:47:52 +0000</pubDate>
       <sparkle:version>202612030543</sparkle:version>
