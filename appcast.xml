@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612062256)</title>
+      <pubDate>Sun, 06 Dec 2026 23:01:12 +0000</pubDate>
+      <sparkle:version>202612062256</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- iPad and an opened iPhone Duo: every screen now follows the width it really has. Payments puts its filters (All, In, Out, To match, No receipt) under the account cards when the toolbar has no room; Statements shows all 12 months with Upload as an icon when narrow; Loans and Analytics fit without cut amounts; the line of totals stays above the search field; Reconcile and the Balance sheet no longer open a sheet by themselves on a narrow screen.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="+MjH1wK9+KnO0hsLABT4hZbUNFipA27QN+WANg3rpQ5WP1rQ6KQFtKusOXsELOqGp/aBBNvmTsKhtVPyRA06Aw==" length="17962530" />
+    </item>
+    <item>
       <title>0.1.0 (202612062035)</title>
       <pubDate>Sun, 06 Dec 2026 20:40:30 +0000</pubDate>
       <sparkle:version>202612062035</sparkle:version>
