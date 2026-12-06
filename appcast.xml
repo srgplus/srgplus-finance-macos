@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612060915)</title>
+      <pubDate>Sun, 06 Dec 2026 09:20:21 +0000</pubDate>
+      <sparkle:version>202612060915</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Today: Cards due now sits in the left column under your accounts, so a long Waiting for you list no longer pushes your cards out of sight.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="aLORvssCFfBNq1OftJTsmJ03t/9SfrULxGO1sg0DTbQjf6fLVj0ioC3q75lW/dcijTSRM2cjz6lUSnri7dodCQ==" length="15956683" />
+    </item>
+    <item>
       <title>0.1.0 (202612060856)</title>
       <pubDate>Sun, 06 Dec 2026 09:00:09 +0000</pubDate>
       <sparkle:version>202612060856</sparkle:version>
