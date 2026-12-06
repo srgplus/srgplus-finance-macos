@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612060826)</title>
+      <pubDate>Sun, 06 Dec 2026 08:30:42 +0000</pubDate>
+      <sparkle:version>202612060826</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Add Account by hand: add a card, a loan or a bank account no bank shares, right on Today, even before your first account. The By hand group always has Add Account.
+- Accounts added by hand stay on Today at $0 too.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="SpaellmaOLM2uRHuiuA8ZkNbZUV8KGTmUTzeSS3gkcOGnKDIhYK5hz2qrwn5CUZDpYvJ9559A7y+XLol/8P3BQ==" length="15949094" />
+    </item>
+    <item>
       <title>0.1.0 (202612050900)</title>
       <pubDate>Sat, 05 Dec 2026 09:04:17 +0000</pubDate>
       <sparkle:version>202612050900</sparkle:version>
