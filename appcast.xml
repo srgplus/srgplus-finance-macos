@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612060933)</title>
+      <pubDate>Sun, 06 Dec 2026 09:37:11 +0000</pubDate>
+      <sparkle:version>202612060933</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Accounts added by hand: add the bank's website (for example chase.com) and Finance shows the bank's logo instead of its initials, on Today, in Cards due and on the account. Change or clear the website under Edit.
+- Statements: a whole year at a time, with Year and Accounts views on Mac and iPad, and every account with its 12 months on iPhone.
+- Payments: your accounts as cards over the list; tap one to see only its payments.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="OOha9xg/kssHgUwad4I+vVkDebAJIk3SCnxola3/4FO1ZZKn26FYVBEA4GIYlPwQsrPItcKTNIv8usyz5hAJCw==" length="16197840" />
+    </item>
+    <item>
       <title>0.1.0 (202612060915)</title>
       <pubDate>Sun, 06 Dec 2026 09:20:21 +0000</pubDate>
       <sparkle:version>202612060915</sparkle:version>
