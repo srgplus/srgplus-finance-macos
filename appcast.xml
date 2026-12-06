@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612062035)</title>
+      <pubDate>Sun, 06 Dec 2026 20:40:30 +0000</pubDate>
+      <sparkle:version>202612062035</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Taxes: every tax case in one place, business and personal: what is owed, the next payment or step and its date, reminders in Calendar, and the letters in SRG+ Docs.
+- iPad and an opened iPhone Duo: every table now fits the screen with its margins; the columns you need least step aside instead of running past the edges, and the buttons over the tables stay in sight.
+- iPhone: account cards in Payments run to the screen's edges.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="o4NkeP7T2IH8N+ZzdIOFvU5a+pQdwCcgcEKA9fftNqOm51y/OzYtar0CmfSQodBLvYbMUEwS2BqIzgGsm+9/BA==" length="17082591" />
+    </item>
+    <item>
       <title>0.1.0 (202612060933)</title>
       <pubDate>Sun, 06 Dec 2026 09:37:11 +0000</pubDate>
       <sparkle:version>202612060933</sparkle:version>
