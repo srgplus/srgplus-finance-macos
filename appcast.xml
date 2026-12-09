@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612092254)</title>
+      <pubDate>Wed, 09 Dec 2026 22:58:20 +0000</pubDate>
+      <sparkle:version>202612092254</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Money that came in can be given a deal from SRG+ CRM: Choose deal… on the deposit.
+- A payment added on a job in SRG+ CRM shows on the deposit it may be: Match puts it on the deposit and gives it the job's deal; Not This hides it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="3UGDeO29T6O3v8w5rIXiY+544qkPK66WytODt0rOZXNHYM61HrqeauJYeMbOyC4cZqPooNfbBu0Va8u/ZJOQCg==" length="18442147" />
+    </item>
+    <item>
       <title>0.1.0 (202612091137)</title>
       <pubDate>Wed, 09 Dec 2026 11:42:44 +0000</pubDate>
       <sparkle:version>202612091137</sparkle:version>
