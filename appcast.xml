@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612110110)</title>
+      <pubDate>Fri, 11 Dec 2026 01:14:32 +0000</pubDate>
+      <sparkle:version>202612110110</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A Finance admin now adds people to SRG+ Finance and changes their roles in Settings › Members and access, as the Owner does. Nobody changes the Owner's role.
+- People can also be given SRG+ Finance from SRG+ Connect › People.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="0MJkx+Tx8rxeSTvGNhGYMML4ztch5Wsg4PeBLUgnBO3GQN3pOSXj/TTdxUQWKecfbjqNYleG6Lgcva/rlioFAw==" length="18442730" />
+    </item>
+    <item>
       <title>0.1.0 (202612092254)</title>
       <pubDate>Wed, 09 Dec 2026 22:58:20 +0000</pubDate>
       <sparkle:version>202612092254</sparkle:version>
