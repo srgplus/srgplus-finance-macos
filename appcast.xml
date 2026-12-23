@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Finance for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.1.0 (202612230620)</title>
+      <pubDate>Wed, 23 Dec 2026 06:25:01 +0000</pubDate>
+      <sparkle:version>202612230620</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+Fixes and small improvements.
+
+- On macOS 26 the app could, once in a while, close right after it opened. Fixed.
+- Settings is in the SRG+ Finance menu, where every Mac app has it. ⌘, opens it as before.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-finance-macos/releases/latest/download/SRG-Plus-Finance.dmg" type="application/octet-stream" sparkle:edSignature="kyAXGUvx4Dpa/MSjxbLO7tBimWGP0g9AB2iB+YgP1D9E0QHt0bzgVDiB1J1trDgsN1M+wodhsvEFV/IzJPlvBA==" length="18534232" />
+    </item>
+    <item>
       <title>0.1.0 (202612110110)</title>
       <pubDate>Fri, 11 Dec 2026 01:14:32 +0000</pubDate>
       <sparkle:version>202612110110</sparkle:version>
